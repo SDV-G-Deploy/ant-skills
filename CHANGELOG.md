@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Documented how to use ANT Plain Language in Grok Build’s Agents Window and Terminal UI, with a reproducible comparison prompt for interpreting test results.
+
 ## 0.5.0 - Research run skill
 
 - Added `ant-research-run`, a skill for splitting deep research into recoverable briefs, evidence artifacts, critique, and synthesis gates.
