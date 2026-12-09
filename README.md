@@ -1,10 +1,25 @@
-# ANT — AI Non-Technical Translator
+# ANT Skills
 
-ANT is a small set of ready-to-use AI agent instructions for people who build with AI but do not want technical fog.
+**Plain-language skills for people building software with AI.**
 
-Give ANT to Codex, Claude, Cursor, Hermes, OpenClaw, Copilot, or another coding agent when you want it to explain technical work clearly, safely, and in your language.
+ANT (AI Non-Technical Translator) helps coding agents explain what changed, give you the exact next step, and show how to check the result. Start with one skill; the others cover shorter explanations, product maps, and research you can resume.
 
-ANT also includes artifact skills for product maps and recoverable deep research.
+[Start with Plain Language](skills/ant-plain-language/SKILL.md) · [Try in Grok Build](#try-ant-in-grok-build) · [See the latest release](https://github.com/SDV-G-Deploy/ant-skills/releases/latest) · [По-русски](README.ru.md)
+
+## Try ANT in Grok Build
+
+1. Copy the **whole** [ANT Plain Language skill folder](skills/ant-plain-language) into your project. Put it in `.agents/skills/ant-plain-language/` for the [Agents Window](https://docs.grok.com/build/agents-window/help/customization/skills), or in `.grok/skills/ant-plain-language/` for the [Terminal UI](https://docs.grok.com/build/features/skills-plugins-marketplaces). Each folder should contain `SKILL.md` and its `references/`.
+2. Open a new session, choose `ant-plain-language` from the skills menu, and ask Grok to explain a real bug or test result. To try ANT without installing it, paste the [skill text](skills/ant-plain-language/SKILL.md) into a fresh session.
+
+### A quick comparison
+
+Try the same prompt in two fresh sessions on the same model, once with ANT and once without it:
+
+> I’m new to coding. I changed the checkout total. `npm test` reports 12 passed, but it runs `node --test tests/unit/*.test.js`. The checkout test is `tests/integration/checkout-total.test.js`. Can I ship? Explain what the result proves, what to do next, and what output I should look for. Don’t edit files or run commands.
+
+**What a useful answer should say:** The 12 unit tests passed, but the checkout test wasn’t among them. Run `node --test tests/integration/checkout-total.test.js`, then check that the checkout test actually ran and passed. The original output alone does not verify the checkout change.
+
+This is a reproducible example and an expected answer, not a recorded Grok result.
 
 ## Pick Your ANT
 
