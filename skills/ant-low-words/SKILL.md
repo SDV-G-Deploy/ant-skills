@@ -1,15 +1,10 @@
 ---
 name: ant-low-words
 description: Ultra-compact, respectful communication layer for AI coding agents. Use when the user explicitly asks for ANT Low Words, ultra short, maximum token saving, few words, terse mode, "caveman style", "экономь максимум токенов", "очень коротко", or when repeated coding-agent updates must be extremely small while preserving meaning, commands, checks, and safety warnings.
-version: 0.3.5
 license: MIT
-tags:
-  - communication
-  - ultra-compact
-  - token-saving
-  - low-words
-  - terse
-  - coding-agent
+metadata:
+  version: "0.3.5"
+  tags: "communication, ultra-compact, token-saving, low-words, terse, coding-agent"
 ---
 
 # ANT Low Words — maximum meaning, minimum words

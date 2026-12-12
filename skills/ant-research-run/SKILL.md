@@ -1,15 +1,10 @@
 ---
 name: ant-research-run
 description: Break deep AI research into recoverable, evidence-based passes. Use when a user asks for deep research, market/lookalike research, repo critique, roadmap research, multi-source investigation, or any long AI-agent research that may hit timeouts, context limits, or produce weak final-only summaries.
-version: 0.5.0
 license: MIT
-tags:
-  - research
-  - deep-research
-  - agent-workflow
-  - checkpoints
-  - non-technical
-  - artifact
+metadata:
+  version: "0.5.0"
+  tags: "research, deep-research, agent-workflow, checkpoints, non-technical, artifact"
 ---
 
 # ANT Research Run
